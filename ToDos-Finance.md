@@ -8,8 +8,7 @@
 
 
 # ToDos
-* DoD
-* Release
+
 
 
 # Know-How
