@@ -1,0 +1,61 @@
+= Versions
+
+.Versions
+|===
+| Version | Features | Date
+
+
+|1.5.0
+a|* remove ING category
+|25.09.2021
+
+|1.4.0
+a|* add display amount always with two digits
+* add check for duplicate transactions
+|25.09.2021
+
+|1.3.0
+a|* add category search
+|10.09.2021
+
+|1.2.0
+a|* add new category rules
+|01.08.2021
+
+|1.1.0
+a|* add new category rules
+* display EmptyPaymentInstrument and EmptyCategory in different color
+|26.06.2021 
+
+|1.0.0
+a|* pass filename as argument to main()
+* commit data in database by pressing commit button
+* suggest payment instrument
+* suggest category
+|15.06.2021   
+
+|0.5.0
+a|* add input text for comment
+* add drop down for category
+* add drop down for payment instrument
+|10.06.2021
+
+|0.4.0
+a|* display new money transfers as text.
+* add ArchUnit tests.
+* add own banner.
+* use Mockito-Kotlin as mocking library.
+|23.05.2021
+
+|0.3.0
+a|* load money transfers from file
+* mock database (jdbcTemplate) in CategoriesTest
+|15.05.2021
+    
+|0.2.0
+a|* setup project (IntelliJ project, GitHub repository, Zeiterfassung)
+* connect to database
+* display ordered list of categories
+|10.05.2021
+
+|===
