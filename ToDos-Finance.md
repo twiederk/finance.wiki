@@ -8,13 +8,13 @@
 
 
 ## Technical
-* remove real data from test database => convert GitRepo from private to public
+* [DONE] remove real data from test database => convert GitRepo from private to public
 
 
 
 # ToDos
-* import androidx.compose.desktop.Window is deprecated
-* display scrollbars
+* DoD
+* Release
 
 
 # Know-How
@@ -22,4 +22,6 @@
 
 
 # Ideas
+* import androidx.compose.desktop.Window is deprecated
+* display scrollbars
 
