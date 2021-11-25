@@ -1,3 +1,6 @@
+* apply OPEN/CLOSE to `MoneyTransferService.filterMoneyTransfer(List<Predicate>)`
+  * `class HashTagFilter : Predicate`
+  * `class DuplicateFilter: Predicate`
 * remove check for hash tag in MoneyTransferService.filterNewMoneyTransfers()
 * fix deprecation warning in MainWindow.kt: Window() is deprecated. Use new Composable Window API (https://github.com/JetBrains/compose-jb/tree/master/tutorials/Window_API_new)
 * set focus in SearchView of CategorySearchView
