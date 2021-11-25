@@ -4,11 +4,12 @@
 
 
 ## Technical
+* Update dependencies
 
 
 
 # ToDos
-
+* Update dependencies
 
 
 # Know-How
