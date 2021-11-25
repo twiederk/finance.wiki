@@ -4,6 +4,10 @@
 |===
 | Version | Features | Date
 
+|1.7.0
+a|* drop already stored money transfers
+|25.11.2021
+
 |1.6.0
 a|* rename from Finance App to Finance Application
 * display version in GUI
