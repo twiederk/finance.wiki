@@ -1,5 +1,4 @@
 * set focus in SearchView of CategorySearchView
-* use isDuplicateTransaction to hide already existing transaction => this would remove the manual step to set "erledigt" in IBBR
 * display version in banner
 * SearchView should stay on top of CategoryList and should not scroll
 * how to test screens in Jetpack for Desktop?
