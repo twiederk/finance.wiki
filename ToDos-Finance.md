@@ -4,8 +4,8 @@
 
 
 ## Technical
-* updated dependencies
-* update new export format of ING
+* [DONE] updated dependencies
+* [DONE] update new export format of ING
 
 
 
