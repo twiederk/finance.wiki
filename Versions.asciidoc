@@ -19,7 +19,7 @@ a|* rename from Finance App to Finance Application
 |22.10.2021
 
 |1.5.0
-a|* remove ING category
+a|* update new export format of ING (remove ING category)
 |25.09.2021
 
 |1.4.0
