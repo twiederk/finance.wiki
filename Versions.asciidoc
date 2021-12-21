@@ -4,6 +4,10 @@
 |===
 | Version | Features | Date
 
+|1.8.0
+a|* update new export format of ING (remove of hash tab)
+|21.12.2021
+
 |1.7.0
 a|* drop already stored money transfers
 |25.11.2021
