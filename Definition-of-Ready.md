@@ -2,6 +2,6 @@
 
 * create branch for next release
 * version
-  * update version with -SNAPSHOT in **build.gradle.kts** and **MainWindow.kt**
+  * update version with -SNAPSHOT in **build.gradle.kts**, **MainWindow.kt** and **banner.txt**
 * commit
 * push to GitHub
