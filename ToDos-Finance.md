@@ -10,6 +10,10 @@
 
 
 # ToDos
+* should CategorySuggestionDb contain the categories?
+* enable test CategorySuggestionDbTest.suggestCategory_allCategories()
+* add separate test for each category
+* add separate test for each payment instrument
 
 
 
