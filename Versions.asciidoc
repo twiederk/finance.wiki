@@ -4,6 +4,10 @@
 |===
 | Version | Features | Date
 
+|1.9.0
+a|* read category rules from database
+|23.12.2021
+
 |1.8.0
 a|* update new export format of ING (remove of hash tab)
 |21.12.2021
