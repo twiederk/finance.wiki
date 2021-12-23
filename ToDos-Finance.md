@@ -1,6 +1,5 @@
 # Requirements
 ## Business
-* read category rules from database
 
 
 
