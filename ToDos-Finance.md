@@ -9,7 +9,8 @@
 
 
 # ToDos
-* add separate test for each payment instrument
+* DoD
+* Release
 
 
 
