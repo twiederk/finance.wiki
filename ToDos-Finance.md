@@ -10,11 +10,9 @@
 
 
 # ToDos
-* Implement CategorySuggestionDb.suggestCategories for List<MoneyTransfer>
-* replace test CategorySuggestionDbTest.suggestCategory_allCategories() with test of two categories
 * add table CategoryRule to src/main/resources/financeDB and real financeDB
-* should CategorySuggestionDb contain the categories?
 * remove CategorySuggestionHardcoded
+* should CategorySuggestionDb contain the categories?
 * add separate test for each category
 * add separate test for each payment instrument
 
