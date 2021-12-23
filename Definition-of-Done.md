@@ -6,7 +6,7 @@
 - Test coverage:  Class: 95% | Method: 83% | Line: 92% | Branch: 0%
 - squashed to one commit
 - merged into main branch
-- released version from main branch (remove -SNAPSHOT from version in **build.gradle.kts** and **MainWindow.kt**)
+- released version from main branch (remove -SNAPSHOT from version in **build.gradle.kts**, **MainWindow.kt** and **banner.txt**)
 - pushed to GitHub
 - deleted feature branch
 - turned requirements into features of version
