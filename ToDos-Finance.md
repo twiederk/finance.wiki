@@ -8,8 +8,6 @@
 
 
 # ToDos
-* DoD
-* Release
 
 
 
