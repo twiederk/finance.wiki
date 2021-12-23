@@ -10,7 +10,6 @@
 
 
 # ToDos
-* remove CategorySuggestionHardcoded
 * should CategorySuggestionDb contain the categories?
 * add separate test for each category
 * add separate test for each payment instrument
