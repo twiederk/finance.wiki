@@ -10,7 +10,6 @@
 
 
 # ToDos
-* add table CategoryRule to src/main/resources/financeDB and real financeDB
 * remove CategorySuggestionHardcoded
 * should CategorySuggestionDb contain the categories?
 * add separate test for each category
