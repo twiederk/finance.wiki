@@ -1,3 +1,5 @@
+* add also Buchungstext;Verwendungszweck from raw data to MoneyTransfer to know more about the transaction
+* set paymentInstrument via a PaymentInstrumentRule to handle accounts like Nebenkosten and d20cs
 * apply OPEN/CLOSE to `MoneyTransferService.filterMoneyTransfer(List<Predicate>)`
   * `class DuplicateFilter: Predicate`
 * fix deprecation warning in MainWindow.kt: Window() is deprecated. Use new Composable Window API (https://github.com/JetBrains/compose-jb/tree/master/tutorials/Window_API_new)
