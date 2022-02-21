@@ -7,7 +7,8 @@
 
 ## Technical
 * replace map of payment instrument rules with list of PaymentInsturmentRule instances
-* [DONE] fix deprecation warning in MainWindow.kt: Window() is deprecated.
+* [DONE] fix deprecation warning in MainWindow.kt: Window() is deprecated
+* [DONE] update dependencies
 
 
 
