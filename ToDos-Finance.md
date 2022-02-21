@@ -18,7 +18,7 @@
 
 
 # Know-How
-* [Top](https://github.com/JetBrains/compose-jb/tree/master/tutorials/Window_API_new#top-level-windows-management)
+* [Top level windows management](https://github.com/JetBrains/compose-jb/tree/master/tutorials/Window_API_new#top-level-windows-management)
 
 
 
