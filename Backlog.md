@@ -1,15 +1,10 @@
-* apply OPEN/CLOSE to `MoneyTransferService.filterMoneyTransfer(List<Predicate>)`
-  * `class DuplicateFilter: Predicate`
-* fix deprecation warning in MainWindow.kt: Window() is deprecated. Use new Composable Window API (https://github.com/JetBrains/compose-jb/tree/master/tutorials/Window_API_new)
 * set focus in SearchView of CategorySearchView
 * SearchView should stay on top of CategoryList and should not scroll
-* how to test screens in Jetpack for Desktop?
 * increase coverage in gui package
+  * how to test screens in Jetpack for Desktop?
 * close cmd window after starting app with Finance.bat
 * display even and odd rows of money transfers in different colors
-* display valuta in german date format
 * add keyboard support to GUI (use tabs to select GUI controls)
-* sort payment instruments alphabetically
 * replace MoneyTransferService with MoneyTransfers class
 * validate data before commit to database
 * use private _name as MutableState and wrap it with public name as LiveData. Then use name.observeAsState in composable to observe name. Change _name to change the value
