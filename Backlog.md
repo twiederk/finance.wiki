@@ -4,7 +4,6 @@
   * `class DuplicateFilter: Predicate`
 * fix deprecation warning in MainWindow.kt: Window() is deprecated. Use new Composable Window API (https://github.com/JetBrains/compose-jb/tree/master/tutorials/Window_API_new)
 * set focus in SearchView of CategorySearchView
-* display version in banner
 * SearchView should stay on top of CategoryList and should not scroll
 * how to test screens in Jetpack for Desktop?
 * increase coverage in gui package
