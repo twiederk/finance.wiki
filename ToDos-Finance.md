@@ -24,5 +24,6 @@
 
 # Ideas
 * replace getBean() statements in main with separate class/bean
+* add reasonForTransfer to MoneyTransferService.isDuplicateMoneyTransfer()
 
 
