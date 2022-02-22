@@ -13,7 +13,7 @@
 
 
 # ToDos
-* display reason for transfer in GUI
+* add reason for transfer to CategoryRule
 
 
 
