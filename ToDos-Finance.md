@@ -1,6 +1,7 @@
 # Requirements
 ## Business
-* add also Verwendungszweck from raw data to MoneyTransfer to know more about the transaction
+* [DONE] add also Verwendungszweck from raw data to MoneyTransfer to know more about the transaction
+* improve category suggestion by including Verwendungszweck
 * set paymentInstrument via a PaymentInstrumentRule to handle accounts like Nebenkosten and d20cs
 
 
