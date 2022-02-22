@@ -13,7 +13,7 @@
 
 
 # ToDos
-* add also Verwendungszweck from raw data to MoneyTransfer to know more about the transaction
+* display reason for transfer in GUI
 
 
 
