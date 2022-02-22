@@ -14,7 +14,9 @@
 
 
 # ToDos
-* add reason for transfer to CategoryRule
+* reuse value of CategoryRule to check also content of reasonForTranfer column, so no changes to CategoryRule is necessary
+* separate loading of CategoryRules from CategorySuggestion
+* write CategorySuggestion test without database access
 
 
 
