@@ -1,7 +1,7 @@
 # Requirements
 ## Business
-* [DONE] add also Verwendungszweck from raw data to MoneyTransfer to know more about the transaction
-* improve category suggestion by including Verwendungszweck
+* [DONE] add also reasonForTransfer (Verwendungszweck) from raw data to MoneyTransfer to know more about the transaction
+* improve category suggestion by including reasonForTransfer
 * set paymentInstrument via a PaymentInstrumentRule to handle accounts like Nebenkosten and d20cs
 
 
@@ -14,9 +14,6 @@
 
 
 # ToDos
-* reuse value of CategoryRule to check also content of reasonForTranfer column, so no changes to CategoryRule is necessary
-* separate loading of CategoryRules from CategorySuggestion
-* write CategorySuggestion test without database access
 
 
 
