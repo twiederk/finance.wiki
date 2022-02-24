@@ -8,7 +8,6 @@
 
 ## Technical
 * load payment instrument rule from database
-* improve payment instrument suggestion by including category
 * use default payment instrument
 * replace map of payment instrument rules with list of PaymentInsturmentRule instances
 * [DONE] fix deprecation warning in MainWindow.kt: Window() is deprecated
