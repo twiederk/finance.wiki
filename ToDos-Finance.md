@@ -1,12 +1,15 @@
 # Requirements
 ## Business
-* [DONE] add also reasonForTransfer (Verwendungszweck) from raw data to MoneyTransfer to know more about the transaction
-* improve category suggestion by including reasonForTransfer
-* set paymentInstrument via a PaymentInstrumentRule to handle accounts like Nebenkosten and d20cs
+* [DONE] display reason for transfer (Verwendungszweck) to have more information the transaction
+* [DONE] improve category suggestion by including reason for transfer
+* improve payment instrument suggestion by including category
 
 
 
 ## Technical
+* load payment instrument rule from database
+* improve payment instrument suggestion by including category
+* use default payment instrument
 * replace map of payment instrument rules with list of PaymentInsturmentRule instances
 * [DONE] fix deprecation warning in MainWindow.kt: Window() is deprecated
 * [DONE] update dependencies
