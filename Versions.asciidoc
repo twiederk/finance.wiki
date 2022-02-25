@@ -4,6 +4,11 @@
 |===
 | Version | Features | Date
 
+|1.10.0
+a|* Added reason for transfer to application.
+* Improved category and payment instrument suggestion.
+|25.02.2022
+
 |1.9.0
 a|* read category rules from database
 |23.12.2021
