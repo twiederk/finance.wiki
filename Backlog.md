@@ -1,3 +1,5 @@
+* replace getBean() statements in main with separate class/bean
+* add reasonForTransfer to MoneyTransferService.isDuplicateMoneyTransfer()
 * set focus in SearchView of CategorySearchView
 * SearchView should stay on top of CategoryList and should not scroll
 * increase coverage in gui package
