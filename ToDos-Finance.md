@@ -10,6 +10,7 @@
 # ToDos
 * send Know-How links to OnlineKnowHowList project
 * move ideas to backlog
+* Fill PaymentInstrumentRule table in Production with rules
 
 
 
