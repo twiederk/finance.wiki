@@ -8,7 +8,6 @@
 
 
 # ToDos
-* Fill PaymentInstrumentRule table in Production with rules
 
 
 
