@@ -7,7 +7,7 @@
   * without com.d20charactersheet.finance.gui package and FinanceApplicationKt class
 * squashed to one commit
 * merged into main branch
-* released version from main branch (remove -SNAPSHOT from version in **build.gradle.kts**, **MainWindow.kt** and **banner.txt**)
+* released version from main branch (remove -SNAPSHOT from version in **build.gradle.kts**, **FinanceApplication.kt** and **banner.txt**)
 * pushed to GitHub
 * deleted feature branch
 * turned requirements into features of version
