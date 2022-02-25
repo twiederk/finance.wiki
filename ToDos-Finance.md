@@ -10,7 +10,7 @@
 # ToDos
 * send Know-How links to OnlineKnowHowList project
 * move ideas to backlog
-* Release
+
 
 
 # Know-How
