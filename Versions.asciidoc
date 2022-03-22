@@ -4,6 +4,10 @@
 |===
 | Version | Features | Date
 
+|1.11.0
+a|* Added support for note in export data of ING
+|21.03.2022
+
 |1.10.0
 a|* Added reason for transfer to application.
 * Improved category and payment instrument suggestion.
