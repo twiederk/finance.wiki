@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-
+* Add adapter to load data from Volksbank
 
 
 ## Technical
@@ -8,6 +8,7 @@
 
 
 # ToDos
+* DoR
 
 
 
