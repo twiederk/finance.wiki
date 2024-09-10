@@ -8,7 +8,6 @@
 
 
 # ToDos
-* DoR
 
 
 
