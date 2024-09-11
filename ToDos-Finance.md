@@ -70,5 +70,5 @@ Caused by: java.lang.NullPointerException
 
 # Ideas
 * Update dependencies
-
+* Check IntelliJ warnings
 
