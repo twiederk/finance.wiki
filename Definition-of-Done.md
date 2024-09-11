@@ -2,7 +2,7 @@
 
 * checked code with IntelliJ code inspection
 * all code committed to VCS
-* Tests passed: 44 of 44 tests
+* Tests passed: 47 of 47 tests
 * Test coverage:  Class: 100% | Method: 96% | Line: 98% | Branch: 62%
   * without com.d20charactersheet.finance.gui package and FinanceApplicationKt class
 * squashed to one commit
