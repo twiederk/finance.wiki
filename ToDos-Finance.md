@@ -8,7 +8,12 @@
 
 
 # ToDos
-* Configure FileParser
+* Document how to build application 
+  * Gradle: bootJar
+* Document how to deploy app
+  * Copy fincance-x.xx.x.jar to C:\Daten\Finanzen\Umsaetze and C:\Daten\Finanzen\Eltern\ElternUmsaetze
+  * Update version Finance.bat and FinanceEltern.bat
+  * Delete old jar
 
 | ING | Volksbank | RawMoneyTransfer |
 |-----|-----------|------------------|
