@@ -10,10 +10,10 @@
 * pushed to GitHub
 * deleted feature branch
 * turned requirements into features of version
-* build application run Gradle: bootJar
+* build application run Gradle: bootJar to create `fincance-x.xx.x.jar` in `build/libs` directory
 * deploy applicaton
-  * Copy fincance-x.xx.x.jar to installation both directories (Umsaetze, ElternUmsaetze)
-  * Update version Finance.bat and FinanceEltern.bat
+  * Copy `fincance-x.xx.x.jar` to installation both directories (`Umsaetze`, `ElternUmsaetze`)
+  * Update version `Finance.bat` and `FinanceEltern.bat`
   * Delete old jar
 * send Know-How links to OnlineKnowHowList project
 * move ideas to backlog
