@@ -6,7 +6,8 @@
 * Test coverage:  Class: 100% | Method: 96% | Line: 97% | Branch: 71%
 * squashed to one commit
 * merged into main branch
-* released version from main branch (remove -SNAPSHOT from version in **build.gradle.kts**, **FinanceApplication.kt** and **banner.txt**)
+* released version from main branch
+  * remove -SNAPSHOT from version in **build.gradle.kts**, **FinanceApplication.kt** and **banner.txt**
 * pushed to GitHub
 * deleted feature branch
 * turned requirements into features of version
