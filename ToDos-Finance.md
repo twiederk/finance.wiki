@@ -7,8 +7,15 @@
 
 
 # ToDos
-* Import all transaction of 2024 in database
-* Reassign categories about miete and nebenkosten
+* Separate Miete and Nebenkosten
+* Group Vereine and Abos by Name Prefix
+* What is
+  * Bundeskasse - Dienstort Weiden -
+  * Gewinnsparverein
+  * Rente R+V Lebensversicherung
+  * Sparkasse München
+* Why is the Telekom invoice volatile?
+
 
 
 
