@@ -1,3 +1,7 @@
+* Update dependencies
+* Check IntelliJ warnings
+* Remove transferfile.parser from src/main/application.properties, because each installation must set this property on its own
+* Make default payment instrument configurable. Remove constant in companian object.
 * replace getBean() statements in main with separate class/bean
 * add reasonForTransfer to MoneyTransferService.isDuplicateMoneyTransfer()
 * set focus in SearchView of CategorySearchView
