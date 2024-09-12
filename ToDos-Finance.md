@@ -8,6 +8,10 @@
 
 
 # ToDos
+* Reassign categories about rente
+* Reassign categories about miete and nebenkosten
+* Export all transaction of 2024 from bank
+* Import all transaction of 2024 in database
 * Document how to build application 
   * Gradle: bootJar
 * Document how to deploy app
