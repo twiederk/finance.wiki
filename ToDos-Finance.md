@@ -7,8 +7,6 @@
 
 
 # ToDos
-* Separate Miete and Nebenkosten
-* Group Vereine and Abos by Name Prefix
 * What is
   * Bundeskasse - Dienstort Weiden -
   * Gewinnsparverein
