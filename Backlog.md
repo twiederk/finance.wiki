@@ -1,3 +1,4 @@
+* Remove real data from test data `volksbank_06_rows.csv`
 * Update dependencies
 * Check IntelliJ warnings
 * Remove transferfile.parser from src/main/application.properties, because each installation must set this property on its own
