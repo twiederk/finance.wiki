@@ -1,3 +1,4 @@
+* Update gradle
 * Remove real data from test data `volksbank_06_rows.csv`
 * Update dependencies
 * Check IntelliJ warnings
