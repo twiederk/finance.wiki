@@ -4,6 +4,11 @@
 |===
 | Version | Features | Date
 
+|1.14.0
+a|* Fixed end of the year bug
+|07.07.2025
+
+
 |1.13.0
 a|* Added Volksbank transfer file parser
 |11.09.2024
