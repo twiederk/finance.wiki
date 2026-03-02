@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* [ ] Add table to support monthy overview of finance of parents
+* [x] Add table to support monthy overview of finance of parents
 
 
 ## Technical
