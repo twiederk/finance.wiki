@@ -1,4 +1,3 @@
-* Add table to support monthy overview of finance of parents
 * Add queries to display same data as in excel
 * Import data from DB to Excel automatically
   * Input parameter: year, month
@@ -6,7 +5,6 @@
   * Add id to Excel to match rows
 * Support resize of layout, that all data is shown properly
 * Add tables and queries about PKV to project databases and fill with test data
-* Update gradle
 * Remove real data from test data `volksbank_06_rows.csv`
 * Update dependencies
 * Check IntelliJ warnings
