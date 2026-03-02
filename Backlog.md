@@ -4,7 +4,6 @@
   * Output parameter: filename, register, column
   * Add id to Excel to match rows
 * Support resize of layout, that all data is shown properly
-* Add tables and queries about PKV to project databases and fill with test data
 * Remove real data from test data `volksbank_06_rows.csv`
 * Update dependencies
 * Check IntelliJ warnings
