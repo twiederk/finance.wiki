@@ -5,6 +5,7 @@
 
 ## Technical
 * Update gradle
+* Add tables and queries about PKV to project databases and fill with test data
 
 
 
