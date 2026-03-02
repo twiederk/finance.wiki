@@ -3,7 +3,6 @@
   * Input parameter: year, month
   * Output parameter: filename, register, column
   * Add id to Excel to match rows
-* Support resize of layout, that all data is shown properly
 * Remove real data from test data `volksbank_06_rows.csv`
 * Update dependencies
 * Check IntelliJ warnings
