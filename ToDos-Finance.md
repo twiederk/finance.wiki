@@ -1,11 +1,11 @@
 # Requirements
 ## Business
-* Add table to support monthy overview of finance of parents
+* [ ] Add table to support monthy overview of finance of parents
 
 
 ## Technical
-* Update gradle
-* Add tables and queries about PKV to project databases and fill with test data
+* [ ] Update gradle
+* [x] Add tables and queries about PKV to project databases and fill with test data
 
 
 
