@@ -1,6 +1,8 @@
 # Requirements
 ## Business
 * [x] Add table to support monthy overview of finance of parents
+* [ ] Support resize of layout, that all data is shown properly
+
 
 
 ## Technical
