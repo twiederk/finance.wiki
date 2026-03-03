@@ -1,6 +1,5 @@
 # Requirements
 ## Business
-* [ ] Bug: App crashes when category is selected (Contraint error)
 
 
 
@@ -10,8 +9,6 @@
 
 
 # ToDos
-* Remove horizonatlScrolling
-* Error appears only when opening category selection (onClick)
 
 
 
