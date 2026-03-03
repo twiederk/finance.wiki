@@ -1,17 +1,18 @@
 # Requirements
 ## Business
-* [x] Add table to support monthy overview of finance of parents
-* [x] Support resize of layout, that all data is shown properly
+* [ ] Bug: App crashes when category is selected (Contraint error)
+
 
 
 
 ## Technical
-* [x] Update gradle
-* [x] Add tables and queries about PKV to project databases and fill with test data
 
 
 
 # ToDos
+* Remove horizonatlScrolling
+* Error appears only when opening category selection (onClick)
+
 
 
 # Know-How
