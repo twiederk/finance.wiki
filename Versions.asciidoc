@@ -4,6 +4,12 @@
 |===
 | Version | Features | Date
 
+|1.15.0
+a|* Added responsive design
+* Added PKV tables
+* Updated gradle
+|03.03.2026
+
 |1.14.0
 a|* Fixed end of the year bug
 |07.07.2025
