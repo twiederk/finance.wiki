@@ -1,6 +1,5 @@
 # Definition of Done
 
-* checked code with IntelliJ code inspection
 * all code committed to VCS
 * Tests passed: 45 of 45 tests
 * Test coverage:  Class: 100% | Method: 96% | Line: 97% | Branch: 71%
