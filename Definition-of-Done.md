@@ -2,7 +2,7 @@
 
 * checked code with IntelliJ code inspection
 * all code committed to VCS
-* Tests passed: 47 of 47 tests
+* Tests passed: 45 of 45 tests
 * Test coverage:  Class: 100% | Method: 96% | Line: 97% | Branch: 71%
 * squashed to one commit
 * merged into main branch
