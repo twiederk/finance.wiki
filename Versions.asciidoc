@@ -4,6 +4,13 @@
 |===
 | Version | Features | Date
 
+|1.15.1
+a|* Fixed bug when clicking on CategoryDropDown.
+* Updated to latest version of ucanaccess
+* Updated to Java 19
+|03.03.2026
+
+
 |1.15.0
 a|* Added responsive design
 * Added PKV tables
