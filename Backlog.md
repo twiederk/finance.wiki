@@ -1,4 +1,3 @@
-* Add account column based on Quelle column. Finally get rid of Quelle column.
 * Add queries to display same data as in excel
 * Transfer data from DB to Excel automatically
   * Input parameter: year, month
