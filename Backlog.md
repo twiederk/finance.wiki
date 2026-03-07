@@ -1,8 +1,3 @@
-* Add queries to display same data as in excel
-* Transfer data from DB to Excel automatically
-  * Input parameter: year, month
-  * Output parameter: filename, register, column
-  * Add id to Excel to match rows
 * Remove real data from test data `volksbank_06_rows.csv`
 * Update dependencies
 * Check IntelliJ warnings
