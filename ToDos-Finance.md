@@ -8,6 +8,8 @@
 
 
 # ToDos
+* ExportSummary needs to store messages
+  * *** No row found for category id 8 ***
 * Support only positive numbers
   * Error message for negative numbers
 * Tear down of export test:
