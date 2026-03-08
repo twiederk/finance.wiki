@@ -1,10 +1,6 @@
 # Requirements
 ## Business
-* Transfer data from DB to Excel automatically
-  * Input parameter: year, month
-  * Output parameter: filename, register, column
-  * Add id to Excel to match rows
-
+* Automatical data transfer data from DB to Excel
 
 
 ## Technical
@@ -12,7 +8,15 @@
 
 
 # ToDos
-* use only java.nio (check imports)
+* Build GUI
+  * Dropdown to choose year
+  * Dropdown to choose month
+  * Button to perform data transfer
+  * Display error/success messages
+* Tear down of export test:
+  * KostenrechnungTest.xlsx should not be modified
+  * Backupfile should be deleted
+* Production data: Add id to Excel to match rows
 
 
 # Know-How
