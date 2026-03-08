@@ -13,7 +13,8 @@
 
 
 # ToDos
-
+* Backup file
+* Load file, edit, save as different file
 
 
 # Know-How
