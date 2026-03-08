@@ -13,7 +13,6 @@
 
 
 # ToDos
-* Load file, edit, save as different file
 * use only java.nio (check imports)
 
 
