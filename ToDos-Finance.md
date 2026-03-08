@@ -10,9 +10,6 @@
 # ToDos
 * Support only positive numbers
   * Error message for negative numbers
-* Tear down of export test:
-  * KostenrechnungTest.xlsx should not be modified
-  * Backupfile should be deleted
 * Build GUI
   * Dropdown to choose year
   * Dropdown to choose month
