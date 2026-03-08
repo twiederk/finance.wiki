@@ -13,8 +13,8 @@
 
 
 # ToDos
-* Backup file
 * Load file, edit, save as different file
+* use only java.nio (check imports)
 
 
 # Know-How
