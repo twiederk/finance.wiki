@@ -8,6 +8,7 @@
 
 
 # ToDos
+* Add test for building mapping
 * Support only positive numbers
   * Error message for negative numbers
 * Build GUI
