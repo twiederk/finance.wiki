@@ -8,12 +8,11 @@
 
 
 # ToDos
-* Delete *_modified file in export()
-* read path and filename from `application.properties`
-* test configuration in production
 * Add test for building mapping
 * Support only positive numbers
   * Error message for negative numbers
+* read path and filename from `application.properties`
+* test configuration in production
 * Build GUI
   * Dropdown to choose year
   * Dropdown to choose month
