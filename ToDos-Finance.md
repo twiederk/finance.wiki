@@ -8,8 +8,6 @@
 
 
 # ToDos
-* Support only positive numbers
-  * Error message for negative numbers
 * Build GUI
   * Dropdown to choose year
   * Dropdown to choose month
