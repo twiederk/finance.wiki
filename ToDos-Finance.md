@@ -8,8 +8,6 @@
 
 
 # ToDos
-* Add message like: Assigned <dbCategory> to <excelCategory> in row <rownumber> with sum <sum>
-  * Add tests for reading data of category table
 * Support only positive numbers
   * Error message for negative numbers
 * Build GUI
