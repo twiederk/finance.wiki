@@ -16,7 +16,9 @@
   * Button to perform data transfer
   * Display error/success messages
 * read path and filename from `application.properties`
-* Production data: Add id to Excel to match rows
+* Modify production data
+  * Add column Typ to Kategorie table and fill it with Ausgaben/Einnahmen
+  * Add id to Excel to match rows
 * test configuration in production
 
 
