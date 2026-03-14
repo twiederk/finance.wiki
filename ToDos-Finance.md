@@ -8,7 +8,11 @@
 
 
 # ToDos
-* test configuration in production
+* compare entered values with database
+* align category names in db and excel
+* check missing values
+* DoD / release
+
 
 
 # Know-How
