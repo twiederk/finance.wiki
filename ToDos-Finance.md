@@ -8,8 +8,6 @@
 
 
 # ToDos
-* Modify production data
-  * Add id to Excel to match rows
 * test configuration in production
 
 
