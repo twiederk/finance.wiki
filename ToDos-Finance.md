@@ -8,6 +8,8 @@
 
 
 # ToDos
+* Application crashes because of last day of month
+* Add categories info, warn, error to SummaryMessage and allow to filter by them
 * Separate class for MoneyTransferTab
 * Read data from application.properties where they are needed an not in App.kt
 * Build GUI
