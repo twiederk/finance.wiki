@@ -1,4 +1,3 @@
-* Add categories info, warn, error to SummaryMessage and allow to filter by them
 * Categorize back lock in New, Now, Next, Later
 * Add queries to display same data as in excel
 * Remove real data from test data `volksbank_06_rows.csv`
