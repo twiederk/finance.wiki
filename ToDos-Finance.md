@@ -11,6 +11,7 @@
 * Throw exception when
   * excel file not found
   * worksheet not found
+* Display a message when ExportSummary is empty
 * Add categories info, warn, error to SummaryMessage
   * sort by category
   * filter by category
