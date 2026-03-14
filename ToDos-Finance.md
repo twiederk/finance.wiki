@@ -8,6 +8,8 @@
 
 
 # ToDos
+* Separate class for MoneyTransferTab
+* Read data from application.properties where they are needed an not in App.kt
 * Build GUI
   * Dropdown to choose year
   * Dropdown to choose month
