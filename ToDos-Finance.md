@@ -8,8 +8,6 @@
 
 
 # ToDos
-* DoD / release
-
 
 
 
@@ -18,5 +16,3 @@
 
 
 # Ideas
-* align category names in db and excel
-* check missing values
