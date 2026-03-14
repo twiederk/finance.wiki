@@ -4,6 +4,10 @@
 |===
 | Version | Features | Date
 
+|1.16.0
+a|* Added export to excel
+|14.03.2026
+
 |1.15.1
 a|* Fixed bug when clicking on CategoryDropDown.
 * Updated to latest version of ucanaccess
