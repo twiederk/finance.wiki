@@ -11,7 +11,6 @@
 * Read data from application.properties where they are needed an not in App.kt
 * Add categories info, warn, error to SummaryMessage
   * sort by category
-  * filter by category
 * Modify production data
   * Add column Typ to Kategorie table and fill it with Ausgaben/Einnahmen
   * Add id to Excel to match rows
