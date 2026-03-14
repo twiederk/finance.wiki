@@ -11,7 +11,6 @@
 * Throw exception when
   * excel file not found
   * worksheet not found
-* Application crashes because of last day of month
 * Add categories info, warn, error to SummaryMessage
   * sort by category
   * filter by category
