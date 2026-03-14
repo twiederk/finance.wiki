@@ -8,7 +8,6 @@
 
 
 # ToDos
-* Display a message when ExportSummary is empty
 * Add categories info, warn, error to SummaryMessage
   * sort by category
   * filter by category
