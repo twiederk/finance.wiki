@@ -1,3 +1,4 @@
+* Use pull request and release in DoD, instead of manual merge and version wiki page
 * Categorize back lock in New, Now, Next, Later
 * Add queries to display same data as in excel
 * Remove real data from test data `volksbank_06_rows.csv`
