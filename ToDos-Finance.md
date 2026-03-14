@@ -8,8 +8,6 @@
 
 
 # ToDos
-* Throw exception when
-  * worksheet not found
 * Display a message when ExportSummary is empty
 * Add categories info, warn, error to SummaryMessage
   * sort by category
