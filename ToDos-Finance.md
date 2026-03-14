@@ -12,7 +12,6 @@
   * sort by category
   * filter by category
 * Read data from application.properties where they are needed an not in App.kt
-* read path and filename from `application.properties`
 * Modify production data
   * Add column Typ to Kategorie table and fill it with Ausgaben/Einnahmen
   * Add id to Excel to match rows
