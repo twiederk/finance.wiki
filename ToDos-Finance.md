@@ -11,7 +11,6 @@
 * Add categories info, warn, error to SummaryMessage
   * sort by category
   * filter by category
-* Separate class for MoneyTransferTab
 * Read data from application.properties where they are needed an not in App.kt
 * read path and filename from `application.properties`
 * Modify production data
