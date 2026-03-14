@@ -8,7 +8,6 @@
 
 
 # ToDos
-* Read data from application.properties where they are needed an not in App.kt
 * Add categories info, warn, error to SummaryMessage
   * sort by category
 * Modify production data
