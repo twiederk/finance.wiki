@@ -8,10 +8,8 @@
 
 
 # ToDos
-* remove dash before each ExportMessage
 * DoD / release
-* align category names in db and excel
-* check missing values
+
 
 
 
@@ -20,3 +18,5 @@
 
 
 # Ideas
+* align category names in db and excel
+* check missing values
