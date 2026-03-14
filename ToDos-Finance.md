@@ -8,7 +8,6 @@
 
 
 # ToDos
-* One test does not clear up properly
 * Modify production data
   * Add column Typ to Kategorie table and fill it with Ausgaben/Einnahmen
   * Add id to Excel to match rows
