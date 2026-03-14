@@ -1,7 +1,7 @@
 # Definition of Done
 
 * all code committed to VCS
-* Tests passed: 45 of 45 tests
+* Tests passed: 62 of 62 tests
 * squashed to one commit
 * merged into main branch
 * released version from main branch
