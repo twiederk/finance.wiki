@@ -1,5 +1,7 @@
 * align category names in db and excel
 * check missing values
+* Export messages should be in German
+* Categories in export messages should be in brackes: Assigned [Spielzeug] (Id: 12) to [Spielzeug] (Row: 20): 20,99
 * Use pull request and release in DoD, instead of manual merge and version wiki page
 * Categorize back lock in New, Now, Next, Later
 * Add queries to display same data as in excel
