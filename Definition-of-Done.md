@@ -1,7 +1,7 @@
 # Definition of Done
 * all code committed and pushed to VCS
 * Tests: 62
-* create [pull request](https://github.com/twiederk/MathDungeon/pulls)
+* create [pull request](https://github.com/finance/MathDungeon/pulls)
   * squash and merge pull request
 * checkout and pull main branch
 * build application run Gradle: bootJar to create `fincance-x.xx.x.jar` in `build/libs` directory
