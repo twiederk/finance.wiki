@@ -10,6 +10,7 @@
 # Next
 * Remove real data from test data `volksbank_06_rows.csv`
 * Check IntelliJ warnings
+* Update dependencies
 * replace getBean() statements in main with separate class/bean
 * add reasonForTransfer to MoneyTransferService.isDuplicateMoneyTransfer()
 * SearchView should stay on top of CategoryList and should not scroll
