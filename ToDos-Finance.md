@@ -11,7 +11,6 @@
 
 ## Technical
 * Use pull request and release in DoD, instead of manual merge and version wiki page
-* Update dependencies
 
 
 
