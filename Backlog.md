@@ -3,7 +3,14 @@
 
 
 # Now
+* Only export data belonging to Geschäftskonto (Id: 4)
 * Add queries to display same data as in excel
+* Print export message also to console
+* Export messages should be in German
+* Categories in export messages should be in brackes: `Assigned [Spielzeug] (Id: 12) to [Spielzeug] (Row: 20): 20,99`
+* Add scrollbars
+* set focus in SearchView of CategorySearchView
+* display even and odd rows of money transfers in different colors
 
 
 
