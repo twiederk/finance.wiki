@@ -15,4 +15,3 @@
   * Delete old jar
 * deleted feature branch
 * move ideas to [backlog](https://github.com/twiederk/finance/wiki/Backlog)
-* send Know-How links to OnlineKnowHowList project
