@@ -4,7 +4,7 @@
 * create [pull request](https://github.com/twiederk/finance/pulls)
   * squash and merge pull request
 * checkout and pull main branch
-* build application run Gradle: bootJar to create `fincance-x.xx.x.jar` in `build/libs` directory
+* build application run `Gradle: bootJar` to create `fincance-x.xx.x.jar` in `build/libs` directory
 * create new [release in GitHub](https://github.com/twiederk/finance/releases)
   * create tag
   * add description to release
