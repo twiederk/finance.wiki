@@ -4,7 +4,7 @@
 
 
 ## Technical
-* [ ] Support new data format
+
 
 
 # ToDos
